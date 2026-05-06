@@ -1,0 +1,6 @@
+data_yaml: data/skin_lesions/data.yaml
+model: yolov8n.pt
+epochs: 30
+imgsz: 640
+project: artifacts/runs
+name: baseline
